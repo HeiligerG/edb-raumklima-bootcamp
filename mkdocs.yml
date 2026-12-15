@@ -1,0 +1,52 @@
+site_name: EDB Raumklima-Bootcamp
+site_description: Ein durchgehendes Runbook für Entwicklerinnen und Entwickler Digital Business
+theme:
+  name: material
+  language: de
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+plugins:
+  - search:
+      lang: de
+markdown_extensions:
+  - admonition
+  - tables
+  - fenced_code
+  - toc:
+      permalink: true
+validation:
+  nav:
+    omitted_files: warn
+  links:
+    not_found: warn
+    anchors: warn
+    unrecognized_links: warn
+nav:
+  - Start: index.md
+  - Arbeitsweise und Setup: start.md
+  - Projekt:
+      - Auftrag, Rollen und MVP: projekt.md
+      - Gültige Regeln und Randwerte: regeln.md
+      - Quellen und Recherche: quellen.md
+      - Übergaben und Zusammenarbeit: zusammenarbeit.md
+  - Tagesaufträge:
+      - Tag 1 – Bedürfnisse verstehen: tage/tag-1.md
+      - Tag 2 – Lösung präzisieren: tage/tag-2.md
+      - Tag 3 – Prüfungen vorbereiten: tage/tag-3.md
+      - Tag 4 – Ergebnisse prüfen: tage/tag-4.md
+      - Tag 5 – Nutzen zeigen: tage/tag-5.md
+  - Kopierbare Vorlagen:
+      - Anwendung und Ablage: vorlagen/index.md
+      - 00 – Stand und Übergabe: vorlagen/00-stand.md
+      - 01 – Interview und Erkenntnisse: vorlagen/01-interview.md
+      - 02 – Anforderungen und Regeln: vorlagen/02-anforderungen.md
+      - 03 – Sollprozess und Aufgabenboard: vorlagen/03-planung.md
+      - 04 – Tests und Rückmeldungen: vorlagen/04-tests.md
+      - 05 – Demo und Reflexion: vorlagen/05-demo.md
+  - Für Trainer:
+      - Vorbereitung: trainer/vorbereitung.md
+      - Durchführung und Hilfestufen: trainer/durchfuehrung.md
+  - Entscheidungen: adr/0001-eigenstaendiger-fachlicher-lernweg.md
+  - Changelog: changelog.md
